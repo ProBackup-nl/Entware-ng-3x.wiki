@@ -1,5 +1,5 @@
 ## Disable built-in entware-ng
-In Padavan's firmware there is a built-in script that installs Entware-ng. We need to disable that, to install Entware-3x manually.
+In [Padavan RT-N56U firmware](https://bitbucket.org/padavan/rt-n56u) there is a built-in script that installs Entware-ng. We need to disable that, to install Entware-3x manually.
 
 Before installation, make sure that on the tab "_Advanced Settings > USB Application > Common Setting_" at the drop-down list "_Allow Run Optware?_", option "_No_" is selected.
 
