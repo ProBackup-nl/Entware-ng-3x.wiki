@@ -1,0 +1,41 @@
+## Disable built-in entware-ng
+In Padavan's firmware there is a built-in script that installs Entware-ng. We need to disable that, to install Entware-3x manually.
+
+Before installation, make sure that on the tab "> Advanced Settings > USB Application > Common Setting" at the drop-down list "> Allow Run Optware?", option "> No" is selected.
+
+Prepare the media according to [the instructions formatting the USB disk drive on the router with Padavan firmware](https://bitbucket.org/padavan/rt-n56u/wiki/EN/HowToConfigureEntware#markdown-header-using-the-router-to-format-the-disk-drive) until (not including) section "> Using Entware".
+
+After the media with the correct file system (ext2, ext3 or ext4) is connected to the router and mounted, create the `/opt/bin` folder and the `/opt/bin/opkg` file on it. If the label of the sda1 section is "> Main", the corresponding command is:
+
+    # mkdir -p /media/Main/opt/bin;touch /media/Main/opt/bin/opkg
+
+This will block the installation of Entware-ng.
+
+"_Enable Entware_" in the web interface ("> USB Applications > General Settings > Enable Optware? - Entware"). We reboot the router, check (`mount` command), that the drive is mounted in `/opt`.
+    
+    /opt/home/admin # mount | grep /opt
+    /dev/sda1 on /opt type ext4 (rw,noatime,data=ordered)
+
+Delete the file created by the firmware scripts:
+
+    # rm /opt/etc/profile
+
+## Optional install entware-3x
+The command is recommended for unification with Entware-3x installations on other devices. The action is not mandatory.
+
+We can install Entware. For a standard installation:
+
+    # wget -O - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_std.sh | /bin/sh
+
+To install the recommended alternative:
+
+    # wget -O - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_alt.sh | /bin/sh
+
+## Optional install openssh server
+In case you used the alternative installation, it is recommended to install ssh server openssh (read the brief instructions below heading "> Installing openssh (Entware)"). Restart the router, then use port 2222 for ssh, root login, password 12345. You can change the password after login, add additional users.
+
+Set the time zone for your region (see the FAQ in the topic). For Amsterdam it is done this way:
+
+    # ln -sf /opt/share/zoneinfo/Europe/Amsterdam /opt/etc/localtime
+
+The installation is complete.
