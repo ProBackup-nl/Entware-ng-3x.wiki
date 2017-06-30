@@ -39,3 +39,13 @@ Set the time zone for your region (see the FAQ in the topic). For Amsterdam it i
     # ln -sf /opt/share/zoneinfo/Europe/Amsterdam /opt/etc/localtime
 
 The installation is complete.
+
+## Ignore
+The installation script and with two instructions:
+
+  1. Add /opt/bin & /opt/sbin to your PATH variable
+  2. Add '/opt/etc/init.d/rc.unslung start' to startup script for Entware-3x services to start
+
+These instructions can be ignored for padavan firmware because the build-in `/usr/bin/opt-start.sh` already extends PATH and start all services named `S*` in directory `/opt/etc/init.d`. Althoug rc.unslung scripts in a more human readable way.
+
+    
