@@ -52,3 +52,11 @@ The installation script ends with two instructions:
   2. > Add '/opt/etc/init.d/rc.unslung start' to startup script for Entware-3x services to start
 
 These instructions can be ignored for padavan firmware because the build-in `/usr/bin/opt-start.sh` already extends PATH and start all services named `S*` in directory `/opt/etc/init.d`.
+
+## Verify
+`$ file /opt/bin/opkg`
+should return something with `interpreter /opt/lib/ld.so.1` like:
+`/opt/bin/opkg: ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1, dynamically linked, interpreter /opt/lib/ld.so.1, for GNU/Linux 3.2.0, stripped`
+
+Entware-ng would return:
+`/opt/bin/opkg: ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), statically linked, stripped`
