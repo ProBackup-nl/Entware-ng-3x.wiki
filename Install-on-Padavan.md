@@ -31,10 +31,10 @@ To install the recommended alternative:
 
     # wget -O - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_alt.sh | /bin/sh
 
-### Difference between entware-3x standard and alternative installation
-Standard will try to symlink /opt/etc/{passwd|group|shells|shadow|gshadow} to their /etc counterparts. 
+### Difference between standard and alternative installation
+Standard will try to symlink @/opt/etc/{passwd|group|shells|shadow|gshadow}@ to their @/etc@ counterparts. 
 
-Alternative installation will always install a separate version of /opt/etc/{passwd|group|shells} (no symbolic linking here). Alternative installation will completely skip /opt/etc/{shadow|gshadow}.
+Alternative installation will always install a separate version of @/opt/etc/{passwd|group|shells}@ (no symbolic linking here). Alternative installation will completely skip @/opt/etc/{shadow|gshadow}@.
 
 ## Optional install openssh server
 In case you used the alternative installation, it is recommended to install ssh server openssh. Read the [brief instructions below heading "_Installing openssh (Entware)_"](https://translate.google.com/translate?sl=ru&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Fforums.zyxmon.org%2Fviewtopic.php%3Fp%3D15556%23p15556#p15572). Restart (`reboot`) the router, then use port 2222 for ssh, `root` login, password `12345`. You can change the password after login, add additional users.
