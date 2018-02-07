@@ -20,8 +20,9 @@ Delete the file created by the firmware scripts:
 
     # rm /opt/etc/profile
 
-## Optional install entware-3x
-The command is recommended for unification with Entware-3x installations on other devices. The action is not mandatory.
+Busybox is recommended for unification with Entware-3x installations on other devices. The action is not mandatory. (??? Firmware already contains busybox)
+
+## Install entware-3x
 
 ### **Standard** installation:
 
