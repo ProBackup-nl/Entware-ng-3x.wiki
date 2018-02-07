@@ -55,8 +55,13 @@ These instructions can be ignored for padavan firmware because the build-in `/us
 
 ## Verify
 `$ file /opt/bin/opkg`
-should return something with `interpreter /opt/lib/ld.so.1` like:
-`/opt/bin/opkg: ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1, dynamically linked, interpreter /opt/lib/ld.so.1, for GNU/Linux 3.2.0, stripped`
+should return something with `interpreter /opt/lib/ld.so.1`
+like:
+```
+/opt/bin/opkg: ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1, dynamically linked, interpreter /opt/lib/ld.so.1, for GNU/Linux 3.2.0, stripped
+```
 
 Entware-ng would return:
-`/opt/bin/opkg: ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), statically linked, stripped`
+```
+/opt/bin/opkg: ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), statically linked, stripped
+```
