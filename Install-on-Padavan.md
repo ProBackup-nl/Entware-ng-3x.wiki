@@ -23,11 +23,11 @@ Delete the file created by the firmware scripts:
 ## Optional install entware-3x
 The command is recommended for unification with Entware-3x installations on other devices. The action is not mandatory.
 
-We can install Entware. For a standard installation:
+For a **standard** installation:
 
     # wget -O - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_std.sh | /bin/sh
 
-To install the recommended alternative:
+To install &mdash; the recommended &mdash; **alternative** way:
 
     # wget -O - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_alt.sh | /bin/sh
 
