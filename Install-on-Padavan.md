@@ -11,6 +11,12 @@ After the media with the correct file system (ext2, ext3 or ext4) is connected t
 
 This will block the installation of Entware-ng.
 
+Unmount the device using command:
+
+    # ejusb
+
+being outside device directories, or unmount via WebGUI ("Network Map > Select USB group > push Eject button") before going to the next step.
+
 Now "_Enable Entware_" in the web interface ("_USB Applications > General Settings > Enable Optware? - Entware_"). Restart (`reboot`) the router, and check (`mount`) that the drive is mounted in `/opt`:
     
     /opt/home/admin # mount | grep /opt
